@@ -5,6 +5,7 @@
   "message.sable_ships.ship_helm_already_present": "This ship already has a helm.",
   "block.sable_ships.ship_engine": "Ship Engine",
   "block.sable_ships.floater": "Floater",
+  "block.sable_ships.ballast": "Ballast",
   "block.sable_ships.oak_ship_helm": "Oak Ship Helm",
   "block.sable_ships.birch_ship_helm": "Birch Ship Helm",
   "block.sable_ships.acacia_ship_helm": "Acacia Ship Helm",
